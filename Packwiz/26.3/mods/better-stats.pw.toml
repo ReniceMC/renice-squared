@@ -1,13 +1,13 @@
 name = "Better Statistics Screen"
-filename = "betterstats-5.9.0+fn-26.3.jar"
+filename = "betterstats-5.10.0+fn-26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/n6PXGAoM/versions/9klmjAbK/betterstats-5.9.0%2Bfn-26.3.jar"
+url = "https://cdn.modrinth.com/data/n6PXGAoM/versions/ToZHtO1f/betterstats-5.10.0%2Bfn-26.3.jar"
 hash-format = "sha512"
-hash = "ef81dcf6ffb9b50fe953fc95c122d5373e310a279ee78f2ad53dd5c790720705d32a1120cdaedb0813f8af44978b37f8385e8f89cf73e8d05bce5d14c9d75d7a"
+hash = "b01b99bea019679930541a989101cf50275f658ff1eb21648d4fa5c61399c321a184416676d07d30f5b8917486d7580546357192d764aa701fc15e10dcf7a2d1"
 
 [update]
 [update.modrinth]
 mod-id = "n6PXGAoM"
-version = "9klmjAbK"
+version = "ToZHtO1f"

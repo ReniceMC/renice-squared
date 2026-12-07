@@ -1,13 +1,13 @@
 name = "TCDCommons API"
-filename = "tcdcommons-5.9.0+fn-26.3.jar"
+filename = "tcdcommons-5.10.0+fn-26.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "042d177619e923f1fa8b0f2fa5c187860891cf9d"
+hash = "7ef5511f79cbae7ec69f8b611e4b187a03377439"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9715644
+file-id = 10024610
 project-id = 711539
