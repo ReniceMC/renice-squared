@@ -4,6 +4,38 @@
 
 ## 26.3
 
+### 3.1.2
+
+2026-12-07
+
+## Beta -> Release
+
+### Updated
+
+MODS
+
+* BadOptimizations
+* Better Block Entities
+* Better Statistics Screen
+* Cloth Config API
+* Collective
+* Config Manager
+* Entity Culling
+* Entity Model Features
+* Entity Texture Features
+* Fabric API
+* Fabric Language Kotlin
+* Iris Shaders
+* Lithium
+* Mod Menu
+* More Culling
+* Reese's Sodium Options
+* Remove Reloading Screen
+* Sodium
+* Sodium Extra
+* TCDCommons API
+* Zoomify
+
 ### 3.1.1-beta
 
 2026-11-21
