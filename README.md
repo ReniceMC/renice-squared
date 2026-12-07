@@ -4,6 +4,10 @@
 
 A lightweight edit of Renice Cubed that removes advantage-giving features while keeping performance improvements, QoL, and customization built around the way you play. It keeps the game clear, smooth and comfortable, without conflicting with public server rules against unfair client-side advantages.
 
+<p>
+  <a href="https://fabricmc.net/"><img src="https://cdn.jsdelivr.net/gh/intergrav/devins-badges@0a3449fd26bf1375d2c5c26f096c8f30aa358766/assets/cozy/supported/fabric_vector.svg" height="44" alt="Available for Fabric" /></a>
+</p>
+
 <br clear="left"/>
 
 [![MOD LIST](https://img.shields.io/badge/%E2%98%B0_MOD_LIST-222222?style=for-the-badge&labelColor=000000)](MOD-LIST.md)
@@ -16,8 +20,4 @@ A lightweight edit of Renice Cubed that removes advantage-giving features while 
 <p>
   <a href="https://modrinth.com/modpack/renice-squared"><img src="https://cdn.jsdelivr.net/gh/intergrav/devins-badges@0a3449fd26bf1375d2c5c26f096c8f30aa358766/assets/compact/available/modrinth_vector.svg" height="40" alt="Available on Modrinth" /></a>
   <a href="https://www.curseforge.com/minecraft/modpacks/renice-squared"><img src="https://cdn.jsdelivr.net/gh/intergrav/devins-badges@0a3449fd26bf1375d2c5c26f096c8f30aa358766/assets/compact/available/curseforge_vector.svg" height="40" alt="Available on CurseForge" /></a>
-</p>
-
-<p>
-  <a href="https://fabricmc.net/"><img src="https://cdn.jsdelivr.net/gh/intergrav/devins-badges@0a3449fd26bf1375d2c5c26f096c8f30aa358766/assets/compact/supported/fabric_vector.svg" height="32" alt="Available for Fabric" /></a>
 </p>
