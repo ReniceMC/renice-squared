@@ -1,0 +1,13 @@
+name = "Dynamic FPS"
+filename = "dynamic-fps-3.11.11+minecraft-26.4.0-fabric.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "5c71382973f91119f954e1cfffbf767e256a2e09"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10143779
+project-id = 335493

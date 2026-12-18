@@ -1,0 +1,13 @@
+name = "Clumps"
+filename = "Clumps-fabric-26.4-26.4.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "03ff2291f887ce1b47f6dc15d1b5cf6937f66eda"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10158676
+project-id = 256717

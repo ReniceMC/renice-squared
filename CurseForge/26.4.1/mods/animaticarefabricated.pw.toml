@@ -1,0 +1,13 @@
+name = "Animatica Refabricated"
+filename = "animatica-0.7.1+beta.1+26.4-fabric.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "86919d7c8bd1212c2b5ff92a71efbd620ec93594"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10183729
+project-id = 1512894

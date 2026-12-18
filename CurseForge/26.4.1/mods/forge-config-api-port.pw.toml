@@ -1,0 +1,13 @@
+name = "Forge Config API Port"
+filename = "forgeconfigapiport-v26.4.2-mc26.4.x+fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ae16add36bbb6397e74890a9eb88beb190310147"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10245114
+project-id = 547434

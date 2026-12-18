@@ -1,0 +1,13 @@
+name = "Remove Reloading Screen"
+filename = "rrls-5.3.0+mc.26.4.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "c3f5384a2f08c569cda4437e21826b70ec21d752"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10396962
+project-id = 833233

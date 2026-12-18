@@ -1,5 +1,71 @@
 # Renice² changelog
 
+# (4.x.x)
+
+## 26.4.1
+
+### 4.0.0-alpha
+
+2026-12-18
+
+* Minecraft has been updated to 26.4.1.
+* options.txt has been migrated to Minecraft 26.4.1's format.
+* The Friends screen has been rebound to `J` to keep `O` available for InventoryHUD+.
+
+### Updated
+
+MODS
+
+* 3D Skin Layers
+* Animatica Refabricated
+* AppleSkin
+* BadOptimizations
+* Better Block Entities
+* Better Statistics Screen
+* Cloth Config API
+* Clumps
+* Collective
+* Config Manager
+* Crash Assistant
+* Cubes Without Borders
+* Debugify
+* Dynamic FPS
+* Entity Culling
+* Entity Model Features
+* Entity Texture Features
+* Fabric API
+* Forge Config API Port
+* Full Brightness Toggle
+* ImmediatelyFast
+* InventoryHUD+
+* Iris Shaders
+* Ixeris
+* LambDynamicLights
+* Lithium
+* Main Menu Credits
+* Mod Menu
+* ModernFix
+* More Culling
+* Reese's Sodium Options
+* Remove Reloading Screen
+* Renice Shot
+* Sodium
+* Sodium Extra
+* Status Effect Bars
+* TCDCommons API
+* YetAnotherConfigLib
+* Zoomify
+
+### Removed
+
+MODS
+
+* e4mc
+* Language Reload
+* OptiGUI
+* Paginated Advancements & Custom Frames
+* Puzzle
+
 # (3.x.x)
 
 ## 26.3

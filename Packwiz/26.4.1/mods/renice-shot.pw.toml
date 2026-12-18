@@ -1,0 +1,13 @@
+name = "Renice Shot"
+filename = "renice-shot-1.4.1+mc26.4.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZDCwiIc3/versions/DxbYga3g/renice-shot-1.4.1%2Bmc26.4.1.jar"
+hash-format = "sha512"
+hash = "bbc90253415beaa7dc73c4e79dbe148a6412c45eba0e7bde40f63ad8f9f2149da14017baa49204bb781850c94645117ebc23409ddc6ee462e822e4bbd1442445"
+
+[update]
+[update.modrinth]
+mod-id = "ZDCwiIc3"
+version = "DxbYga3g"

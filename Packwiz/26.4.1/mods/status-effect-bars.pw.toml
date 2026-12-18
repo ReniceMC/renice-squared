@@ -1,0 +1,13 @@
+name = "Status Effect Bars"
+filename = "status-effect-bars-1.0.13.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/x02cBj9Y/versions/DCkXnx6u/status-effect-bars-1.0.13.jar"
+hash-format = "sha512"
+hash = "7d20680e60869de101e5f6d34b7bd528c13aa18a61187eb793210e68af7e22db65b1e6af73d3d535bd5088f79cf2174146a22e86d91fcb06273f746616b49fe9"
+
+[update]
+[update.modrinth]
+mod-id = "x02cBj9Y"
+version = "DCkXnx6u"

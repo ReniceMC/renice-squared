@@ -1,0 +1,13 @@
+name = "Debugify"
+filename = "debugify-26.4.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f22be2a8974342f196428ee6b176143c0a34df35"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10155480
+project-id = 596224

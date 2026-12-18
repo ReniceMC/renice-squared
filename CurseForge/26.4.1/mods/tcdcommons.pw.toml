@@ -1,0 +1,13 @@
+name = "TCDCommons API"
+filename = "tcdcommons-5.11.0+fn-26.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "cd5467550158ba3619d0c334adb182c5711521ae"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10160658
+project-id = 711539
