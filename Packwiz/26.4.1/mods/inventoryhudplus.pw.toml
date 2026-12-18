@@ -1,0 +1,13 @@
+name = "InventoryHUD+"
+filename = "inventoryhud.fabric.26.4-3.4.38.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Kp2uclYl/versions/yD0PuO8r/inventoryhud.fabric.26.4-3.4.38.jar"
+hash-format = "sha512"
+hash = "6c8a00c03a1df5484e5ec6e84ca8a7675b2418cda63d23e4799d6f583528db156d15127ca750ba9dcc943bf2d7054f7e459e27a93ccbfff222293da12d020b3f"
+
+[update]
+[update.modrinth]
+mod-id = "Kp2uclYl"
+version = "yD0PuO8r"

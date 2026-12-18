@@ -1,0 +1,13 @@
+name = "Status Effect Bars"
+filename = "status-effect-bars-1.0.13.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "40d304a18e4332a2ac982d70ae86070fe84794a7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10151031
+project-id = 615459

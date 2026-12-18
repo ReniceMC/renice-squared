@@ -1,0 +1,13 @@
+name = "Renice Shot"
+filename = "renice-shot-1.4.1+mc26.4.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "978766636248b2cd27c4aead7b804093280f0007"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10403378
+project-id = 1655703

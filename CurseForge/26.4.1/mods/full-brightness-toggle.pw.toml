@@ -1,0 +1,13 @@
+name = "Full Brightness Toggle"
+filename = "fullbrightnesstoggle-26.4.1-5.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "2d81511c01b4f818bfe1ec6fcdc861a3c491c0ef"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10403086
+project-id = 391656

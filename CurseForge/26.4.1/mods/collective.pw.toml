@@ -1,0 +1,13 @@
+name = "Collective"
+filename = "collective-26.4.0-9.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "08b654ea58362320b502c52846b8989219cba235"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10385538
+project-id = 342584

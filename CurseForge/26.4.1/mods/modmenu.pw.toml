@@ -1,0 +1,13 @@
+name = "Mod Menu"
+filename = "modmenu-22.0.0-rc.2.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "ae26422974102d7fa7d924f94a17a184022d2104"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10403445
+project-id = 308702

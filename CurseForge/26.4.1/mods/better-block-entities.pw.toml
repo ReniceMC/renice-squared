@@ -1,0 +1,13 @@
+name = "Better Block Entities"
+filename = "bbe-fabric-1.4.1+mc26.4.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "fdd3558ec707b0a697d5e540790c5d567ae0b869"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10163507
+project-id = 1434533

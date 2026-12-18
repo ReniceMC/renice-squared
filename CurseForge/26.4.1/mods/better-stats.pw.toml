@@ -1,0 +1,13 @@
+name = "Better Statistics Screen"
+filename = "betterstats-5.11.0+fn-26.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "988b1961ed005eada828bf3100eda2d7fc0a7c58"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10160664
+project-id = 667464

@@ -1,0 +1,13 @@
+name = "Config Manager"
+filename = "ConfigManager-fabric-26.4-1.2.0.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "2012689e733a8b580af5b8bd2591a5f9eaea1319"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10144826
+project-id = 1340480

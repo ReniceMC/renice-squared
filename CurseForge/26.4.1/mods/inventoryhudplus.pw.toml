@@ -1,0 +1,13 @@
+name = "InventoryHUD+"
+filename = "inventoryhud.fabric.26.4-3.4.38.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "fa3269861087f8a39cd64956230fe9a3fbb5940b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10220972
+project-id = 357540

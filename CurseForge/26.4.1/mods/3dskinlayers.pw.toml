@@ -1,0 +1,13 @@
+name = "3D Skin Layers"
+filename = "skinlayers3d-fabric-1.12.0-mc26.4.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "6a93672a183da3e6832a0901bbd077c09a919a33"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10172968
+project-id = 521480
