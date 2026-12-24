@@ -4,6 +4,30 @@
 
 ## 26.4.1
 
+### 4.1.0-alpha
+
+2026-12-24
+
+### Added
+
+MODS
+
+* OptiGUI
+
+### Updated
+
+MODS
+
+* Better Block Entities
+* Clumps
+* Collective
+* Debugify
+* Entity Model Features
+* Entity Texture Features
+* Fabric API
+* Forge Config API Port
+* Mod Menu
+
 ### 4.0.0-alpha
 
 2026-12-18

@@ -5,10 +5,6 @@ file = "config/crash_assistant/config.toml"
 hash = "ecc3fe8e35ddd3c5933e9b96bd9b5d99d7176a749782341d7728c824506d6a29"
 
 [[files]]
-file = "config/fabric_loader_dependencies.json"
-hash = "4f83dcfc3da29e32be1c2d2c3864a75cb3280b34333efc15a3b0426708df0e31"
-
-[[files]]
 file = "config/modpack_defaults/config/BBEConfig.json"
 hash = "5ddb74be59ebf3e145cdf3740c87c24c0e626c52893865e431a3eef9d10140e2"
 
@@ -26,7 +22,7 @@ hash = "08b789827f7cbfaf5bffd5aedb6dfe9889e216e87be4674299781934658767af"
 
 [[files]]
 file = "config/modpack_defaults/config/isxander-main-menu-credits.json"
-hash = "83dbf9e21ce3619ad91ef003d3e23f84746984c97faa766950c4000d58b1feb0"
+hash = "6c2476452d0dba1f26838fd64e60248d4fe460cdf4ccbdfebc86df453db622e7"
 
 [[files]]
 file = "config/modpack_defaults/config/moreculling.toml"
@@ -58,7 +54,7 @@ metafile = true
 
 [[files]]
 file = "mods/better-block-entities.pw.toml"
-hash = "e1bb88d0a0f49a4c1c0b2f89863de7653e86b2c629034819e829c25856aac269"
+hash = "e3ce27a932f12d472c566cf3a82b9e829d215cfc9f4559eaac87c65d3b22d8ea"
 metafile = true
 
 [[files]]
@@ -78,12 +74,12 @@ metafile = true
 
 [[files]]
 file = "mods/clumps.pw.toml"
-hash = "0d9bff373f5571ab28751b467d7fb804489c565d7758d42d616325b02e4417dd"
+hash = "e73f46053253964f4be3776c18a06bfc439cc85b9c481217e95477f278c9d551"
 metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "479e5c3c8e5ea12c85615003fd6181867b599dd3b8b07aa0f24addb8d1bff675"
+hash = "fe15e838c0424744fa0009eead87bf4406587708ea80a4ce2a456504550ae826"
 metafile = true
 
 [[files]]
@@ -108,7 +104,7 @@ metafile = true
 
 [[files]]
 file = "mods/debugify.pw.toml"
-hash = "19234788031032cee21c300ff840c07e47f0c05f872ac2b923820a5fac2066f0"
+hash = "361d884a5475e301ee6606f56861fc7da16e581747ec63513a8525eead41ac31"
 metafile = true
 
 [[files]]
@@ -118,7 +114,7 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "ccf2f24d53d8cbf7d13dc619a49e1589f73e340f61ff76c8ab9482064a168db7"
+hash = "0321700cec783a0f62ed372e784061fd47b9238f3db64d6b07112844bec8f2f0"
 metafile = true
 
 [[files]]
@@ -128,12 +124,12 @@ metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "e0ea022f4821064c5ade34905b55a29c72ab2eba006a7ae2e92d25fe8edb1771"
+hash = "9f834f5c992aab6addba1b554a63c4e0b974de44cb92526ee84aea18142eef00"
 metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "8e95af7846a17b79c449a7e4770bd2096ce43e743c82dd4b294123bb182703ab"
+hash = "f996947547f69eeda36f88b4d670cade34651c875e1b1ca39ea92a5fddad487c"
 metafile = true
 
 [[files]]
@@ -148,7 +144,7 @@ metafile = true
 
 [[files]]
 file = "mods/forge-config-api-port.pw.toml"
-hash = "1b77980b532af0cb39a382ec796488d03e46d83b80e658c505f574f23d3e3a54"
+hash = "d3829bbeff5ab4d98970e1ceaec29536024f01d575fa816e15d31f8b0c9901cd"
 metafile = true
 
 [[files]]
@@ -203,7 +199,7 @@ metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "bfd4a6683432d5afbf08bebb0d5f34f25f92e91fc99bb13b6ecac43cdd3f2e2d"
+hash = "9e06b2fb4e468b1d98296caea63877dda88da40127a197a8fa3191b9e6cec069"
 metafile = true
 
 [[files]]
@@ -214,6 +210,11 @@ metafile = true
 [[files]]
 file = "mods/moreculling.pw.toml"
 hash = "a04221ee702f8b0f1eb75d5d45309bfc8fd53de8f6575ba26baa473dcb376b52"
+metafile = true
+
+[[files]]
+file = "mods/optigui.pw.toml"
+hash = "6fc26a1446e54ed4b5da339d9a257ef6c96ef3472e14e41fb15a1728b45f2458"
 metafile = true
 
 [[files]]

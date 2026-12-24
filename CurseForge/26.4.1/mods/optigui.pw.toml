@@ -1,0 +1,13 @@
+name = "OptiGUI"
+filename = "optigui-2.3.0-beta.11+26.4.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "d27e6294bb003f7b7d5e3f9cb6fae3846732918a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10475224
+project-id = 619986
