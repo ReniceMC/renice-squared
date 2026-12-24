@@ -1,13 +1,13 @@
 name = "Clumps"
-filename = "Clumps-fabric-26.4-26.4.1.jar"
+filename = "Clumps-fabric-26.4.1-26.4.1.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Wnxd13zP/versions/4RNo5eMU/Clumps-fabric-26.4-26.4.1.jar"
+url = "https://cdn.modrinth.com/data/Wnxd13zP/versions/VtlA3h1m/Clumps-fabric-26.4.1-26.4.1.1.jar"
 hash-format = "sha512"
-hash = "de5b834d86584d42c9b31410c845fef828ad29991cf19617a4d713a64640e0e87a416a6ff15cbfee09409cb63fa403ac82fdaa16198ce201195bafa08652347d"
+hash = "8c54d75f4610e911bb87b80137e676af80ca1460a7ef46d2f3a109672c3fae799692dbb57c54dfe746fdea7584372dc630501de81023b7c010daff9fc976943e"
 
 [update]
 [update.modrinth]
 mod-id = "Wnxd13zP"
-version = "4RNo5eMU"
+version = "VtlA3h1m"
