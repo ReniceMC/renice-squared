@@ -4,6 +4,31 @@
 
 ## 26.4.1
 
+### 4.2.0-alpha
+
+2026-12-31
+
+### Added
+
+MODS
+
+* Paginated Advancements & Custom Frames
+* Puzzle
+
+### Updated
+
+MODS
+
+* Animatica Refabricated
+* BadOptimizations
+* Better Block Entities
+* Better Statistics Screen
+* Collective
+* ImmediatelyFast
+* Mod Menu
+* ModernFix
+* Reese's Sodium Options
+
 ### 4.1.0-alpha
 
 2026-12-24

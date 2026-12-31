@@ -1,0 +1,13 @@
+name = "Paginated Advancements & Custom Frames"
+filename = "PaginatedAdvancements-2.9.0+26.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c41639deccb6298e5dcc4acbd00ffa1a2e688688"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10605483
+project-id = 618770

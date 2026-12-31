@@ -9,6 +9,10 @@ file = "config/modpack_defaults/config/BBEConfig.json"
 hash = "5ddb74be59ebf3e145cdf3740c87c24c0e626c52893865e431a3eef9d10140e2"
 
 [[files]]
+file = "config/modpack_defaults/config/PaginatedAdvancements.json5"
+hash = "cb1b2d69ce730aefea756494541b70caeb5dfd729c43043d2514d8dc2f06096e"
+
+[[files]]
 file = "config/modpack_defaults/config/debugify.json"
 hash = "dd1807598691d791d5881d8e5fac3fb409c431fc4416ce43059a40fb53858db8"
 
@@ -22,7 +26,11 @@ hash = "08b789827f7cbfaf5bffd5aedb6dfe9889e216e87be4674299781934658767af"
 
 [[files]]
 file = "config/modpack_defaults/config/isxander-main-menu-credits.json"
-hash = "6c2476452d0dba1f26838fd64e60248d4fe460cdf4ccbdfebc86df453db622e7"
+hash = "377b3fd376aa77967465c3aa356ec2acbcd077d016fcd14a7f945c7ac523b76f"
+
+[[files]]
+file = "config/modpack_defaults/config/modernfix-mixins.properties"
+hash = "9a7a2aca7f0116322d1c509b2a2488f352529f3c981cf33f6410f5fd313fe66c"
 
 [[files]]
 file = "config/modpack_defaults/config/moreculling.toml"
@@ -39,7 +47,7 @@ metafile = true
 
 [[files]]
 file = "mods/animaticarefabricated.pw.toml"
-hash = "e6f1fcbdcbe4da5a0b73e93b40d6a7417e075090d20a377d70b290dde2193d78"
+hash = "53b9cefb00a537f31e7a4690fe12f426150097fb997d17d9617f6547c1b8a99d"
 metafile = true
 
 [[files]]
@@ -49,12 +57,12 @@ metafile = true
 
 [[files]]
 file = "mods/badoptimizations.pw.toml"
-hash = "6dfc11687f0e0f28dbda4b13c0f809460f569c20cabd2d6714889d3f5344ec06"
+hash = "ead850c5325b3640b309cd87901b79bb850a914f22348a14dc22c59a4d8e13e8"
 metafile = true
 
 [[files]]
 file = "mods/better-block-entities.pw.toml"
-hash = "e3ce27a932f12d472c566cf3a82b9e829d215cfc9f4559eaac87c65d3b22d8ea"
+hash = "d01d7b4886acdccf7ea94143282039b6be5a672bc72275bddf9e400c2788856d"
 metafile = true
 
 [[files]]
@@ -64,7 +72,7 @@ metafile = true
 
 [[files]]
 file = "mods/better-stats.pw.toml"
-hash = "66f916f65338794c5d57934838d9206e52c0f39fc3c12599bfa59408822349f2"
+hash = "ce5cc0342d1c3472a18ae8438c0984a09ffac2fe615b05b70714b4ca43030329"
 metafile = true
 
 [[files]]
@@ -79,7 +87,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "fe15e838c0424744fa0009eead87bf4406587708ea80a4ce2a456504550ae826"
+hash = "b6f5477a640b830758b4d626df97530dbe6fa71177447498027adb57acb3b907"
 metafile = true
 
 [[files]]
@@ -154,7 +162,7 @@ metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "e21b64481b1bd0f3f3760a50fa68bbcb5eb559980c9b881998f7e538c1894fd9"
+hash = "ed3f860ddcb96f0e9d3ab01c89f82302316f8afa21d74dc1b45d795c548ad005"
 metafile = true
 
 [[files]]
@@ -194,12 +202,12 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix-mvus.pw.toml"
-hash = "5f8a38f3bf3b7a8599b24d05a84100c418550cfdad4e3a394cc7380ed0f885d8"
+hash = "2cd0281ebffd039d1a793b4d4bffee867e4e9b91cf8911f22eb247075916c8ab"
 metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "9e06b2fb4e468b1d98296caea63877dda88da40127a197a8fa3191b9e6cec069"
+hash = "a5c3782d9813611207f3c3fa03389531d3728372c30a69ff8091f9e4158959e1"
 metafile = true
 
 [[files]]
@@ -218,8 +226,18 @@ hash = "6fc26a1446e54ed4b5da339d9a257ef6c96ef3472e14e41fb15a1728b45f2458"
 metafile = true
 
 [[files]]
+file = "mods/paginated-advancements.pw.toml"
+hash = "76c720b95c51c4a618855d503b8feac4bd79199b3063a956a0ff272382dc8815"
+metafile = true
+
+[[files]]
+file = "mods/puzzle.pw.toml"
+hash = "b7e351036ea84fdb371f33d638a264b6990e050f4e3dcadf406837b26a4e5072"
+metafile = true
+
+[[files]]
 file = "mods/reeses-sodium-options.pw.toml"
-hash = "0f889d3ab2f715b91b95bc03639c4981f134060335b5b91bad48f2367f394af8"
+hash = "4009fa71ea3ec73c45c21a2fb2de4cb0abe5fb9df602b391ff957c8243061c14"
 metafile = true
 
 [[files]]
