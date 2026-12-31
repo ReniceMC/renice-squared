@@ -1,12 +1,12 @@
 name = "Renice Squared"
 author = "Wechirok"
-version = "4.1.0-alpha"
+version = "4.2.0-alpha"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "3c8bdb99fb9f4405c4ab8b85ca337b8b67cb2a995421ff996cb4418ce74983b5"
+hash = "d551644acddbb900b07f15e36088ab7350985d0a535e19b21e1b0f230b5f1e44"
 
 [versions]
 fabric = "0.20.1"
